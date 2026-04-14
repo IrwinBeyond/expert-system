@@ -1,0 +1,9 @@
+com\irwin\gastrousus\model\Fakta.class
+com\irwin\gastrousus\model\FaktaId.class
+com\irwin\gastrousus\Main.class
+com\irwin\gastrousus\service\ForwardChainingService.class
+com\irwin\gastrousus\repository\FaktaRepository.class
+com\irwin\gastrousus\repository\RuleRepository.class
+com\irwin\gastrousus\ui\MainFrame.class
+com\irwin\gastrousus\model\Rule.class
+com\irwin\gastrousus\model\FaktaType.class
